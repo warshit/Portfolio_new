@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { Link } from 'react-router-dom';
 import { SOCIAL_LINKS } from '../constants';
 import { FadeIn } from './FadeIn';
 
@@ -68,15 +69,13 @@ export const Contact: React.FC = () => {
             GitHub
             <span className="absolute bottom-0 left-0 w-0 h-px bg-black dark:bg-white group-hover:w-full transition-all duration-300 ease-out"></span>
           </a>
-          <a
-            href={SOCIAL_LINKS.resume}
-            target="_blank"
-            rel="noreferrer"
+          <Link
+            to={SOCIAL_LINKS.resume}
             className="text-gray-600 dark:text-gray-400 hover:text-black dark:hover:text-white transition-colors duration-200 relative group"
           >
             Resume
             <span className="absolute bottom-0 left-0 w-0 h-px bg-black dark:bg-white group-hover:w-full transition-all duration-300 ease-out"></span>
-          </a>
+          </Link>
         </div>
       </section>
     </FadeIn>

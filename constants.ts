@@ -390,7 +390,7 @@ export const SKILLS: SkillCategory[] = [
 ];
 
 export const SOCIAL_LINKS = {
-  resume: "/resume.pdf",
+  resume: "/resume",
   github: "https://github.com/warshit",
   linkedin: "https://linkedin.com/in/varshith-b-98051a28b",
   email: "varshith.b0111@gmail.com"
