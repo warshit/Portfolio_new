@@ -1,0 +1,22 @@
+Replace lines 123-228 in ProjectDetail.tsx with this:
+
+      {/* PROJECT PREVIEW */}
+      <ScrollFadeIn>
+        <div className="w-full max-w-6xl mx-auto px-6 md:px-12 lg:px-20 pb-24 md:pb-32">
+          <div className="relative">
+            {/* Main image container with simple border */}
+            <div className="w-full aspect-[16/9] bg-gray-100 dark:bg-gray-900 flex items-center justify-center relative overflow-hidden border border-gray-200 dark:border-gray-800">
+              <div 
+                className="absolute inset-0 opacity-[0.03] dark:opacity-[0.08]" 
+                style={{ 
+                  backgroundImage: 'radial-gradient(circle, currentColor 1px, transparent 1px)', 
+                  backgroundSize: '32px 32px' 
+                }}
+              />
+              <span className="font-display text-3xl md:text-5xl text-gray-300 dark:text-gray-700 font-bold tracking-tight relative z-10">
+                {project.title}
+              </span>
+            </div>
+          </div>
+        </div>
+      </ScrollFadeIn>
